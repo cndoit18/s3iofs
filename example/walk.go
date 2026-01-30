@@ -11,7 +11,7 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/s3"
 	"github.com/aws/smithy-go/logging"
 	"github.com/rs/zerolog/log"
-	"github.com/wolfeidau/s3iofs"
+	"github.com/cndoit18/s3iofs"
 )
 
 func main() {

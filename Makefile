@@ -3,7 +3,7 @@ ci: lint test
 
 mocks:
 	@echo "--- build all the mocks"
-	@go run github.com/golang/mock/mockgen -destination=mocks/s3api.go -package=mocks github.com/wolfeidau/s3iofs S3API
+	@go run github.com/golang/mock/mockgen -destination=mocks/s3api.go -package=mocks github.com/cndoit18/s3iofs S3API
 .PHONY: mocks
 
 lint: 
@@ -15,6 +15,6 @@ test:
 	@echo "--- test all the things"
 	@go test -coverprofile=coverage.txt ./...
 	@go tool cover -func=coverage.txt
-	@cd integration; go test -coverpkg=github.com/wolfeidau/s3iofs -coverprofile=coverage.txt ./...
+	@cd integration; go test -coverpkg=github.com/cndoit18/s3iofs -coverprofile=coverage.txt ./...
 	@cd integration; go tool cover -func=coverage.txt	
 .PHONY: test

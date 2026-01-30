@@ -1,4 +1,4 @@
-module github.com/wolfeidau/s3iofs
+module github.com/cndoit18/s3iofs
 
 go 1.24
 
